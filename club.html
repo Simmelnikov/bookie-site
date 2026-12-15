@@ -7,7 +7,7 @@
 <meta name="description" content="Литературный клуб с 2021 года. Читаем вместе, встречаемся онлайн и офлайн, создаём совместные проекты.">
 <link rel="icon" type="image/png" sizes="64x64" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-<meta name="theme-color" content="#F3EEE3">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bookie">
 <meta property="og:title" content="О клубе — Bookie">
@@ -19,10 +19,12 @@
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.chatlc.com/images/og.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F3EEE3}
+body{margin:0;background:#FFFFFF}
 a{color:#F3EEE3}a:hover{color:#7A5C2E}
 html{scroll-behavior:smooth}
 .faq summary{list-style:none;display:flex;justify-content:space-between;gap:16px}
@@ -39,104 +41,144 @@ section{scroll-margin-top:100px}
 .t{border-collapse:separate;border-spacing:0;overflow:clip}
 @media (max-width: 700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr)) !important;grid-auto-rows:160px !important}}
 .t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:none}
+@media (max-width: 760px){
+.page{width:auto !important;height:auto !important;min-height:0 !important}
+.page section,.page footer{width:100% !important;padding-left:20px !important;padding-right:20px !important;box-sizing:border-box}
+.page footer{height:auto !important;padding-top:56px !important}
+.page footer>div{width:100% !important;box-sizing:border-box}
+.page section:not([style*="padding: 0"]){padding-top:72px !important;padding-bottom:72px !important}
+.page section[style*="padding: 0"]{padding-bottom:72px !important}
+.page section *{max-width:100%}
+.page p{width:auto !important}
+.page section{height:auto !important}
+.page a[style*="text-transform: uppercase"]{letter-spacing:1px !important}
+.page [style*="minmax(340px"],.page [style*="minmax(300px"],.page [style*="minmax(280px"]{grid-template-columns:minmax(0,1fr) !important}
+.page img[style*="height: 250px"]{height:150px !important}
+.page img[style*="height: 170px"]{height:110px !important}
+.stats li span:first-child{font-size:19px !important}
+.stats li span:last-child{font-size:22px !important}
+.faq summary{font-size:21px !important}
+.t{min-width:0 !important;display:block}
+.t thead,.t tbody{display:block}
+.t tr{display:grid !important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.t tr>*:first-child{grid-column:1 / -1}
+.t thead tr>th:first-child{display:none}
+.t th,.t td{width:auto !important;padding:16px 14px !important;font-size:17px !important}
+.t tbody th{padding:24px 0 10px !important;font-size:11px !important}
+.t thead th{padding-top:24px !important}
+.t thead th div+div{font-size:28px !important}
+.pod{border-radius:12px !important;aspect-ratio:4 / 5 !important}
+.pod>img{width:100% !important;height:62% !important;top:0 !important}
+.pod>div[aria-hidden]{background:linear-gradient(180deg,rgba(27,30,69,.1) 20%,rgba(27,30,69,.85) 52%,#1B1E45 64%) !important}
+.pod>div:last-child{padding:24px !important;justify-content:flex-end !important;gap:18px}
+.pod>div:last-child>div:first-child{position:absolute;top:20px;left:24px}
+.pod>div:last-child img{height:40px !important}
+.pod>div:last-child>div:first-child span,.pod>div:last-child>div:nth-child(2)>p:first-child,.pod>div:last-child>div:last-child>span:last-child{font-size:11px !important;letter-spacing:2px !important}
+.pod>div:last-child p+p{font-size:44px !important;letter-spacing:0 !important;margin-top:10px !important}
+.pod svg[viewBox="0 0 220 40"]{width:140px !important;margin-top:14px !important}
+.pod>div:last-child>div:last-child>span:first-child{width:52px !important;height:52px !important}
+.pod>div:last-child>div:last-child svg{width:16px !important}
+}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none !important}</style>
 </head>
 <body>
-<div style="font-family: Manrope, system-ui, sans-serif; color: #0E2620; background: #F3EEE3; min-height: 100%">
+<div class="page" style="font-family: Manrope, system-ui, sans-serif; color: #1B1E45; background: #FFFFFF; min-height: 100%">
 
 
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 64px; text-align: center">
 <nav aria-label="Навигационная цепочка" style="font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #7A5C2E"><a href="index.html" style="color: #7A5C2E; text-decoration: none">Главная</a> <span aria-hidden="true">/</span> О клубе</nav>
-<h1 style="margin: 20px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(48px, 6vw, 84px); font-weight: 500; line-height: 1.02">О клубе</h1>
+<h1 style="margin: 20px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(48px, 6vw, 84px); font-weight: 500; line-height: 1.02">о клубе</h1>
 
 </section>
 
 <section id="how" style="max-width: 1200px; margin: 0 auto; padding: 88px 32px">
-<h2 style="margin: 0 0 56px; text-align: center; font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 4vw, 52px); font-weight: 400">Как живёт клуб</h2>
+
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 48px">
 <div style="text-align: center">
-<div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 56px; line-height: 1; color: #7A5C2E">I</div>
+<div style="font-family: 'Caveat', cursive; font-weight: 400; font-style: normal; font-size: 67px; line-height: 1; color: #7A5C2E">I</div>
 <h3 style="margin: 20px 0 12px; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600">Голосуем за книгу</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4F5E55">Книгу выбирают участники голосованием в закрытом чате Bookie. Результат публикуем в Literature Chat.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #51546E">Книгу выбирают участники голосованием в закрытом чате Bookie. Результат публикуем в Literature Chat.</p>
 </div>
 <div style="text-align: center">
-<div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 56px; line-height: 1; color: #7A5C2E">II</div>
+<div style="font-family: 'Caveat', cursive; font-weight: 400; font-style: normal; font-size: 67px; line-height: 1; color: #7A5C2E">II</div>
 <h3 style="margin: 20px 0 12px; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600">Читаем в ритме</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4F5E55">Ритм чтения Bookie: 1–2 книги в месяц, в зависимости от объёма и сложности произведения.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #51546E">Ритм чтения Bookie: 1–2 книги в месяц, в зависимости от объёма и сложности произведения.</p>
 </div>
 <div style="text-align: center">
-<div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 56px; line-height: 1; color: #7A5C2E">III</div>
+<div style="font-family: 'Caveat', cursive; font-weight: 400; font-style: normal; font-size: 67px; line-height: 1; color: #7A5C2E">III</div>
 <h3 style="margin: 20px 0 12px; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600">Встречаемся онлайн и офлайн</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4F5E55">Трансляции встреч в Telegram с прямым участием. Если Telegram даёт сбой, эфир переезжает в Clubhouse.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #51546E">Трансляции встреч в Telegram с прямым участием. Если Telegram даёт сбой, эфир переезжает в Clubhouse.</p>
 </div>
 </div>
 </section>
 
-<section id="formats" style="background: #E9E1D0; padding: 88px 32px">
+<section id="formats" style="background: #FFFFFF; padding: 88px 32px">
 <div style="max-width: 1200px; margin: 0 auto">
 <div style="display: flex; align-items: center; justify-content: center; gap: clamp(32px, 8vw, 120px)">
 <img src="images/logo-B.png" alt="Bookie" style="height: 170px; width: auto">
 <span aria-hidden="true" style="font-family: 'Cormorant Garamond', serif; font-size: 72px; line-height: 1">&amp;</span>
 <img src="images/logo-L.png" alt="Literature Chat" style="height: 170px; width: auto">
 </div>
-<h2 style="margin: 48px 0 0; text-align: center; font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 4vw, 52px); font-weight: 500">Два формата</h2>
-<p style="margin: 16px auto 48px; text-align: center; font-size: 17px; line-height: 1.7; max-width: 640px; color: #4F5E55">Bookie - закрытое ядро клуба. Literature Chat - открытая витрина, через которую можно познакомиться с миром Bookie.</p>
+<h2 style="margin: 88px 0 0; text-align: center; font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 4vw, 52px); font-weight: 500">Два формата</h2>
+<p style="margin: 16px auto 48px; text-align: center; font-size: 17px; line-height: 1.7; max-width: 640px; color: #51546E">Bookie — закрытое ядро клуба. Literature Chat — открытая витрина, через которую можно познакомиться с миром Bookie.<br><br></p>
 <div style="overflow-x: auto">
 <table class="t" style="width: 100%; min-width: 760px; text-align: left">
 <thead>
 <tr>
 <th scope="col" style="width: 22%; padding: 0"><br></th>
-<th scope="col" class="bk" style="width: 39%; padding: 40px 36px 14px; vertical-align: bottom; background: #0E2620; color: #EFE7D6"><div style="font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #C2A06A">Luxury Maximum</div><div style="margin-top: 8px; font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 500; line-height: 1">Bookie</div><div style="width: 40px; height: 1px; background: #C2A06A; margin-top: 18px"></div></th>
-<th scope="col" style="width: 39%; padding: 40px 36px 14px; vertical-align: bottom; color: #0E2620"><div style="font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #7A5C2E">Base Minimum</div><div style="margin-top: 8px; font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 500; line-height: 1">Literature Chat</div><div style="width: 40px; height: 1px; background: #A88752; margin-top: 18px"></div></th>
+<th scope="col" class="bk" style="width: 39%; padding: 40px 36px 14px; vertical-align: bottom; background: #1B1E45; color: #EFE7D6"><div style="font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #C2A06A">Luxury Maximum</div><div style="margin-top: 8px; font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 500; line-height: 1">Bookie</div><div style="width: 40px; height: 1px; background: #C2A06A; margin-top: 18px"></div></th>
+<th scope="col" style="width: 39%; padding: 40px 36px 14px; vertical-align: bottom; color: #1B1E45"><div style="font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #7A5C2E">Base Minimum</div><div style="margin-top: 8px; font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 500; line-height: 1">Literature Chat</div><div style="width: 40px; height: 1px; background: #A88752; margin-top: 18px"></div></th>
 </tr>
 </thead>
 <tbody>
-<tr><th scope="row" style="padding: 30px 28px 30px 0; vertical-align: top; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: #7A5C2E">Позиционирование</th><td class="bk" style="padding: 26px 36px; vertical-align: top; background: #0E2620; color: #EFE7D6; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35">Закрытое ядро клуба. <span style="font-style: italic">Best friends only</span></td><td style="padding: 26px 36px; vertical-align: top; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35; color: #0E2620">Открытое внешнее поле бренда</td></tr>
-<tr><th scope="row" style="padding: 30px 28px 30px 0; vertical-align: top; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: #7A5C2E">Доступ</th><td class="bk" style="padding: 26px 36px; vertical-align: top; background: #0E2620; color: #EFE7D6; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35">Только участники, внёсшие депозит — высокий уровень ценности</td><td style="padding: 26px 36px; vertical-align: top; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35; color: #0E2620">Открытая среда, аудитория сохраняется полностью</td></tr>
-<tr><th scope="row" style="padding: 30px 28px 30px 0; vertical-align: top; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: #7A5C2E">Эксклюзив</th><td class="bk" style="padding: 26px 36px; vertical-align: top; background: #0E2620; color: #EFE7D6; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35">Трансляции встреч клуба, прямое участие</td><td style="padding: 26px 36px; vertical-align: top; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35; color: #0E2620">Короткие видеоматериалы, интересные цитаты</td></tr>
+<tr><th scope="row" style="padding: 30px 28px 30px 0; vertical-align: top; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: #7A5C2E">Позиционирование</th><td class="bk" style="padding: 26px 36px; vertical-align: top; background: #1B1E45; color: #EFE7D6; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35">Закрытое ядро клуба. <span style="font-family: 'Caveat', cursive; font-weight: 400; font-style: normal; font-size: 1.2em">Best friends only</span></td><td style="padding: 26px 36px; vertical-align: top; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35; color: #1B1E45">Открытое внешнее поле бренда</td></tr>
+<tr><th scope="row" style="padding: 30px 28px 30px 0; vertical-align: top; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: #7A5C2E">Доступ</th><td class="bk" style="padding: 26px 36px; vertical-align: top; background: #1B1E45; color: #EFE7D6; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35">Только участники, внёсшие депозит — высокий уровень ценности</td><td style="padding: 26px 36px; vertical-align: top; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35; color: #1B1E45">Открытая среда, аудитория сохраняется полностью</td></tr>
+<tr><th scope="row" style="padding: 30px 28px 30px 0; vertical-align: top; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: #7A5C2E">Эксклюзив</th><td class="bk" style="padding: 26px 36px; vertical-align: top; background: #1B1E45; color: #EFE7D6; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35">Трансляции встреч клуба, прямое участие</td><td style="padding: 26px 36px; vertical-align: top; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35; color: #1B1E45">Короткие видеоматериалы, интересные цитаты</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 </section>
 
-<section id="projects" style="background: #0E2620; color: #EFE7D6; padding: 88px 32px">
+<section id="projects" style="background: #FFFFFF; color: #1B1E45; padding: 88px 32px">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 100%">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 4vw, 52px); font-weight: 500">Проекты клуба</h2>
-<p style="margin: 20px 0 0; font-size: 17px; line-height: 1.7; max-width: 640px; color: #B9B09C; width: 761px">Bookie - творческий центр, где рождаются совместные проекты: тематические подкасты, образовательные курсы, издание книг. Уже работают:</p>
+<p style="margin: 20px 0 0; font-size: 17px; line-height: 1.7; max-width: 640px; color: #51546E; width: 761px">Bookie — творческий центр, где рождаются совместные проекты: тематические подкасты, образовательные курсы, издание книг. Уже работают:</p>
 </div>
 <div style="flex: 1 1 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
-<div style="border: 1px solid #4A6B5E; padding: 32px">
+<div style="border: 1px solid #A88752; padding: 32px">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500">«Человек и книги»</p>
-<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #B9B09C">Фотопроект клуба</p>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #51546E">Фотопроект клуба</p>
 </div>
-<div style="border: 1px solid #4A6B5E; padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px">
+<div style="border: 1px solid #A88752; padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500">Подкаст Bookie</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B9B09C">Наш YouTube-канал</p>
-<a href="https://youtube.com/@bookie.podcast" target="_blank" rel="noopener" style="margin-top: 8px; display: inline-flex; align-items: center; gap: 10px; background: #C2A06A; color: #0E2620; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; padding: 14px 22px; text-decoration: none"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="#0E2620"><path d="M3 1.5 L12 7 L3 12.5 Z"></path></svg>Смотреть на YouTube →</a>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #51546E">Наш YouTube-канал</p>
+<a href="https://youtube.com/@bookie.podcast" target="_blank" rel="noopener" style="margin-top: 8px; display: inline-flex; align-items: center; gap: 10px; background: #C2A06A; color: #1B1E45; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; padding: 14px 22px; text-decoration: none"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="#1B1E45"><path d="M3 1.5 L12 7 L3 12.5 Z"></path></svg>Смотреть на YouTube →</a>
 </div>
-<div style="border: 1px solid #4A6B5E; padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px">
-<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500">Рилсы</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B9B09C">Короткие видео в Instagram</p>
-<a href="https://www.instagram.com/literature.chat/" target="_blank" rel="noopener" style="margin-top: 8px; display: inline-flex; align-items: center; gap: 10px; border: 1px solid #C2A06A; color: #EFE7D6; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; padding: 13px 21px; text-decoration: none"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#C2A06A" stroke-width="1.4"><rect x="1.5" y="1.5" width="13" height="13" rx="4"></rect><circle cx="8" cy="8" r="3"></circle><circle cx="12" cy="4" r="0.6" fill="#C2A06A"></circle></svg>Смотреть в Instagram →</a>
+<div style="border: 1px solid #A88752; padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500">Reels</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #51546E">Короткие видео в Instagram</p>
+<a href="https://www.instagram.com/literature.chat/" target="_blank" rel="noopener" style="margin-top: 8px; display: inline-flex; align-items: center; gap: 10px; border: 1px solid #A88752; color: #1B1E45; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; padding: 13px 21px; text-decoration: none"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#C2A06A" stroke-width="1.4"><rect x="1.5" y="1.5" width="13" height="13" rx="4"></rect><circle cx="8" cy="8" r="3"></circle><circle cx="12" cy="4" r="0.6" fill="#C2A06A"></circle></svg>Смотреть в Instagram →</a>
 </div>
 </div>
 </div>
 </section>
 
-<footer style="background: #0E2620; color: #EFE7D6; padding: 72px 32px 32px; width: 1418px; height: 374px">
+<footer style="background: #1B1E45; color: #EFE7D6; padding: 72px 32px 32px; width: 1376px; height: 407px">
 <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 48px">
-<div><img src="images/logo-B-cream.png" alt="Bookie" style="height: 96px; width: auto"><p style="margin: 20px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-style: italic">Tell only your best friends</p><p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #B9B09C">Литературный клуб с 2021 года. Встречи онлайн и офлайн.</p></div>
+<div><img src="images/logo-B-cream.png" alt="Bookie" style="height: 96px; width: auto"><p style="font-family: 'Caveat', cursive; font-weight: 400; margin: 20px 0 0; font-size: 31px; font-style: normal">Tell only your best friends</p><p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #B9B09C">Литературный клуб с 2021 года. Встречи онлайн и офлайн.</p></div>
 <div><p style="margin: 0 0 18px; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: #C2A06A">Сайт</p><ul style="margin: 0; padding: 0; list-style: none; font-size: 15px"><li style="margin: 0 0 10px"><a href="index.html" style="color: #EFE7D6; text-decoration: none">Главная</a></li><li style="margin: 0 0 10px"><a href="club.html" style="color: #EFE7D6; text-decoration: none">О клубе</a></li><li style="margin: 0 0 10px"><a href="book.html" style="color: #EFE7D6; text-decoration: none">Книга месяца</a></li><li style="margin: 0 0 10px"><a href="join.html" style="color: #EFE7D6; text-decoration: none">Участие</a></li><li style="margin: 0 0 10px"><a href="meetings.html" style="color: #EFE7D6; text-decoration: none">Встречи</a></li></ul></div>
 <div><p style="margin: 0 0 18px; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: #C2A06A">Мы в сети</p><ul style="margin: 0; padding: 0; list-style: none; font-size: 15px"><li style="margin: 0 0 10px"><a href="https://t.me/+7Q3R8TOMorgxZjZi" target="_blank" rel="noopener" style="color: #EFE7D6; text-decoration: none">Telegram · Literature Chat</a></li><li style="margin: 0 0 10px"><a href="https://web.tribute.tg/d/FzC" target="_blank" rel="noopener" style="color: #EFE7D6; text-decoration: none">Вступить в Bookie (Tribute)</a></li><li style="margin: 0 0 10px"><a href="https://youtube.com/@bookie.podcast" target="_blank" rel="noopener" style="color: #EFE7D6; text-decoration: none">YouTube · подкаст</a></li><li style="margin: 0 0 10px"><a href="https://www.instagram.com/literature.chat/" target="_blank" rel="noopener" style="color: #EFE7D6; text-decoration: none">Instagram · рилсы</a></li></ul></div>
 </div>
-<div style="max-width: 1200px; margin: 56px auto 0; padding-top: 24px; border-top: 1px solid #2C4A3F; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 13px; color: #8FA197"><span>© 2021–2026 Bookie</span><span>Литературный клуб · встречи онлайн и офлайн</span></div>
+<div style="max-width: 1200px; margin: 56px auto 0; padding-top: 24px; border-top: 1px solid #34386A; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 13px; color: #9497B5"><span>© 2021–2026 Bookie</span><span>Литературный клуб · встречи онлайн и офлайн</span></div>
 </footer>
 </div>
+
+
 
 </body>
 </html>
