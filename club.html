@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>О клубе — Bookie</title>
+<title>О клубе – Bookie</title>
 <meta name="description" content="Литературный клуб с 2021 года. Читаем вместе, встречаемся онлайн и офлайн, создаём совместные проекты.">
 <link rel="icon" type="image/png" sizes="64x64" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bookie">
-<meta property="og:title" content="О клубе — Bookie">
+<meta property="og:title" content="О клубе – Bookie">
 <meta property="og:description" content="Литературный клуб с 2021 года. Читаем вместе, встречаемся онлайн и офлайн, создаём совместные проекты.">
 <meta property="og:url" content="https://www.chatlc.com/club.html">
 <meta property="og:image" content="https://www.chatlc.com/images/og.jpg">
@@ -19,12 +19,14 @@
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.chatlc.com/images/og.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500;1,600&amp;display=swap" rel="stylesheet">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#FFFFFF}
+html,body{margin:0;background:#1B1E45}
+.page{min-height:0 !important}
+.page>footer:last-child{box-shadow:0 1200px 0 1200px #1B1E45}
 a{color:#F3EEE3}a:hover{color:#7A5C2E}
 html{scroll-behavior:smooth}
 .faq summary{list-style:none;display:flex;justify-content:space-between;gap:16px}
@@ -41,7 +43,83 @@ section{scroll-margin-top:100px}
 .t{border-collapse:separate;border-spacing:0;overflow:clip}
 @media (max-width: 700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr)) !important;grid-auto-rows:160px !important}}
 .t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:none}
+.core{animation:coreGlow 3.2s ease-in-out infinite}
+.core::after{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,rgba(255,255,255,0) 40%,rgba(200,210,255,.18) 50%,rgba(255,255,255,0) 60%);transform:translateX(-70%);animation:coreSheen 4.5s ease-in-out infinite;pointer-events:none}
+.core-t{position:relative;z-index:1;background:linear-gradient(100deg,#EFE7D6 0%,#EFE7D6 38%,#C9D1FF 48%,#FFFFFF 50%,#C9D1FF 52%,#EFE7D6 62%,#EFE7D6 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent !important;animation:coreText 4.5s ease-in-out infinite;text-shadow:none}
+@keyframes coreGlow{0%,100%{box-shadow:0 12px 30px rgba(27,30,69,.4),inset 0 0 0 1.5px #6E7BD8,0 0 0 0 rgba(120,135,240,0),0 0 14px 2px rgba(120,135,240,.14)}50%{box-shadow:0 12px 30px rgba(27,30,69,.4),inset 0 0 0 1.5px #9AA6F5,0 0 0 6px rgba(120,135,240,.06),0 0 24px 6px rgba(120,135,240,.22)}}
+@keyframes coreSheen{0%,35%{transform:translateX(-70%)}75%,100%{transform:translateX(70%)}}
+@keyframes coreText{0%,35%{background-position:100% 0}75%,100%{background-position:0 0}}
+@media (prefers-reduced-motion: reduce){.core,.core::after,.core-t{animation:none}.core{box-shadow:0 12px 30px rgba(27,30,69,.4),inset 0 0 0 1.5px #9AA6F5,0 0 20px 4px rgba(120,135,240,.2)}}
+.scrollcue{position:absolute;left:50%;bottom:48px;width:140px;margin-left:-70px;display:flex;flex-direction:column;align-items:center;gap:14px;color:#F3EADB;text-decoration:none;opacity:.95;transition:opacity .3s}
+.sc-t{font-family:'Montserrat',sans-serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;padding-left:6px}
+.sc-c{position:relative;width:84px;height:84px;border-radius:50%;border:1.5px solid rgba(243,234,219,.8);display:flex;align-items:center;justify-content:center;background:rgba(10,16,12,.25);backdrop-filter:blur(2px);animation:cueBob 2.2s ease-in-out infinite;transition:background .3s,transform .3s}
+.sc-c::after{content:"";position:absolute;inset:-1.5px;border-radius:50%;border:1.5px solid rgba(243,234,219,.6);animation:cueRing 2.2s ease-out infinite}
+.scrollcue:hover .sc-c{background:rgba(243,234,219,.15)}
+.scrollcue:hover{opacity:1}
+@keyframes cueBob{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+@keyframes cueRing{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.55);opacity:0}}
+@media (prefers-reduced-motion: reduce){.sc-c,.sc-c::after{animation:none}}
+.eco-card,.eco-dia,.eco-dia>p,.eco-dia>.orbit,.core,.eco-link{transition:opacity .45s ease,box-shadow .45s ease,transform .45s ease,filter .45s ease}
+.eco-dia,.core{cursor:pointer}
+.orbit-2{animation:orbSpin 18s linear infinite}
+.orb-dot{position:absolute;top:-4px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#C2A06A;box-shadow:0 0 8px 2px rgba(194,160,106,.55)}
+@keyframes orbSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){.orbit-2{animation:none}}
+.eco:has(.eco-dia:hover):not(:has(.core:hover)) .eco-dia{box-shadow:inset 0 0 0 1.5px rgba(74,98,66,.45),0 0 0 8px rgba(74,98,66,.07),0 0 70px 16px rgba(120,150,105,.35) !important;transform:scale(1.02)}
+.eco:has(.eco-dia:hover):not(:has(.core:hover)) .eco-lc{box-shadow:0 0 0 1.5px rgba(74,98,66,.45),0 20px 50px -12px rgba(74,98,66,.45),0 0 46px 6px rgba(120,150,105,.3);transform:translateY(-6px)}
+.eco:has(.eco-dia:hover):not(:has(.core:hover)) .eco-link:first-of-type{filter:drop-shadow(0 0 6px rgba(226,200,138,.9))}
+.eco:has(.eco-dia:hover):not(:has(.core:hover)) .eco-bk{opacity:.35;filter:saturate(.5)}
+.eco:has(.eco-dia:hover):not(:has(.core:hover)) .core{opacity:.45;animation:none !important}
+.eco:has(.core:hover) .core{opacity:1;animation:none !important;transform:scale(1.08);box-shadow:0 12px 30px rgba(27,30,69,.4),inset 0 0 0 2px #C9D1FF,0 0 0 6px rgba(120,135,240,.12),0 0 40px 10px rgba(120,135,240,.35) !important}
+.eco:has(.core:hover) .eco-bk{box-shadow:0 0 0 2px #9AA6F5,0 20px 50px -12px rgba(27,30,69,.6),0 0 30px 4px rgba(120,135,240,.28);transform:translateY(-6px)}
+.eco:has(.core:hover) .eco-lc{opacity:.35;filter:saturate(.5)}
+.eco:has(.core:hover) .eco-dia>p,.eco:has(.core:hover) .eco-dia>.orbit{opacity:.3}
+.eco:has(.core:hover) .eco-dia{box-shadow:inset 0 0 0 1px rgba(74,98,66,.08) !important;background:radial-gradient(circle,rgba(74,98,66,.10) 0%,rgba(74,98,66,.04) 50%,rgba(74,98,66,0) 100%) !important}
+@media (prefers-reduced-motion: reduce){.eco-card,.eco-dia,.core{transition:none}}
+.eco-card{scroll-margin-top:90px}
+@media (min-width: 761px){#how>div:last-child>div{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}#how>div:last-child h3{align-self:start}}
+@media (min-width: 1100px){#how>div:last-child>div{position:relative}#how>div:last-child>div+div::before{content:"";position:absolute;left:-48px;top:0;bottom:0;width:1px;background:linear-gradient(180deg,rgba(194,160,106,0),rgba(194,160,106,.55) 18%,rgba(194,160,106,.55) 82%,rgba(194,160,106,0))}}
+#how div[role="img"]{width:132px;height:132px !important;margin:0 auto;border-radius:50%;background:transparent;box-shadow:inset 0 0 0 1.5px #C2A06A,0 0 0 7px #FFFFFF,0 0 0 8px rgba(194,160,106,.35)}
+#how div[role="img"] svg{width:68px;height:68px}
+.eco-card{cursor:default}
+.eco:has(.eco-lc:hover) .eco-dia{box-shadow:inset 0 0 0 1.5px rgba(74,98,66,.45),0 0 0 8px rgba(74,98,66,.07),0 0 70px 16px rgba(120,150,105,.35) !important;transform:scale(1.02)}
+.eco:has(.eco-lc:hover) .eco-lc{box-shadow:0 0 0 1.5px rgba(74,98,66,.45),0 20px 50px -12px rgba(74,98,66,.45),0 0 46px 6px rgba(120,150,105,.3);transform:translateY(-6px)}
+.eco:has(.eco-lc:hover) .eco-bk{opacity:.35;filter:saturate(.5)}
+.eco:has(.eco-lc:hover) .core{opacity:.45;animation:none !important}
+.eco:has(.eco-bk:hover) .core{opacity:1;animation:none !important;transform:scale(1.08);box-shadow:0 12px 30px rgba(27,30,69,.4),inset 0 0 0 2px #C9D1FF,0 0 0 6px rgba(120,135,240,.12),0 0 40px 10px rgba(120,135,240,.35) !important}
+.eco:has(.eco-bk:hover) .eco-bk{box-shadow:0 0 0 2px #9AA6F5,0 20px 50px -12px rgba(27,30,69,.6),0 0 30px 4px rgba(120,135,240,.28);transform:translateY(-6px)}
+.eco:has(.eco-bk:hover) .eco-lc{opacity:.35;filter:saturate(.5)}
+.eco:has(.eco-bk:hover) .eco-dia>p{opacity:.3}
+.eco:has(.eco-bk:hover) .eco-dia{box-shadow:inset 0 0 0 1px rgba(74,98,66,.08) !important;background:radial-gradient(circle,rgba(74,98,66,.10) 0%,rgba(74,98,66,.04) 50%,rgba(74,98,66,0) 100%) !important}
+.eco:has(.eco-dia:hover) .eco-link{opacity:0 !important;filter:none !important}
+.dia-go:focus-visible{outline:2px solid #C2A06A;outline-offset:4px}
+.eco-card:target{animation:cardFlash 1.8s ease-out}
+@keyframes cardFlash{0%{box-shadow:0 0 0 0 rgba(226,200,138,0)}25%{box-shadow:0 0 0 4px #E2C88A,0 0 60px 14px rgba(226,200,138,.6)}100%{box-shadow:0 0 0 0 rgba(226,200,138,0)}}
 @media (max-width: 760px){
+#formats{padding-bottom:32px !important}
+#formats .eco{margin-bottom:24px !important}
+#projects{padding-top:56px !important}
+#how>div{grid-template-columns:minmax(0,1fr) !important;gap:88px !important}
+#how div[role="img"]{width:150px !important;height:150px !important}
+#how div[role="img"] svg{width:80px !important;height:80px !important}
+#how h3{font-size:32px !important;margin-top:18px !important}
+#how p{font-size:18px !important;line-height:1.7 !important}
+.eco{grid-template-columns:minmax(0,1fr) !important;gap:32px !important;justify-items:center}
+.eco-dia{order:1;width:min(300px,78vw) !important;height:min(300px,78vw) !important;margin-bottom:50px}
+.eco-dia .core{width:36% !important;height:36% !important;margin:-18% 0 0 -18% !important}
+.eco-dia>p{top:36px !important;font-size:18px !important}
+.eco-link{display:none !important}
+.eco-lc{order:2}
+.eco-bk{order:3}
+.eco-card{width:100%;box-sizing:border-box;padding:24px !important}
+.eco .shot{width:min(260px,100%) !important}
+#hero{min-height:0 !important;height:auto !important;aspect-ratio:2 / 3;padding-left:12px !important;padding-right:12px !important;padding-top:calc(61.9% - 126px) !important;padding-bottom:0 !important;justify-content:flex-start !important;background-size:auto,100% auto !important;background-position:center,center top !important}
+#hero nav{font-size:10px !important;letter-spacing:4px !important}
+#hero p:first-of-type{font-size:28px !important;margin-top:12px !important}
+#hero h1{font-size:72px !important}
+#hero p:last-of-type{font-size:13px !important;line-height:1.55 !important;margin-top:12px !important;max-width:330px !important;height:auto !important;margin-left:auto !important;margin-right:auto !important}
+.scrollcue{position:relative !important;left:auto !important;bottom:auto !important;margin:66px auto 0 !important}
+.sc-c{width:52px !important;height:52px !important}
 .page{width:auto !important;height:auto !important;min-height:0 !important}
 .page section,.page footer{width:100% !important;padding-left:20px !important;padding-right:20px !important;box-sizing:border-box}
 .page footer{height:auto !important;padding-top:56px !important}
@@ -58,15 +136,20 @@ section{scroll-margin-top:100px}
 .stats li span:first-child{font-size:19px !important}
 .stats li span:last-child{font-size:22px !important}
 .faq summary{font-size:21px !important}
-.t{min-width:0 !important;display:block}
-.t thead,.t tbody{display:block}
-.t tr{display:grid !important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.t tr>*:first-child{grid-column:1 / -1}
-.t thead tr>th:first-child{display:none}
-.t th,.t td{width:auto !important;padding:16px 14px !important;font-size:17px !important}
-.t tbody th{padding:24px 0 10px !important;font-size:11px !important}
-.t thead th{padding-top:24px !important}
-.t thead th div+div{font-size:28px !important}
+.t{min-width:0 !important;display:grid !important;grid-template-columns:minmax(0,1fr)}
+.t thead,.t tbody,.t tr{display:contents !important}
+.t thead tr>th:first-child,.t tbody th[scope="row"]{display:none !important}
+.t th,.t td{display:block;width:auto !important;padding:12px 24px !important;font-size:20px !important;border:none !important}
+.t thead th{padding-top:30px !important;padding-bottom:8px !important}
+.t thead th div+div{font-size:32px !important}
+.t thead th.bk{order:1;border-radius:20px 20px 0 0}
+.t td.bk{order:2}
+.t tbody tr:last-child td.bk{border-radius:0 0 20px 20px;padding-bottom:30px !important}
+.t thead th:not(.bk){order:3;margin-top:24px;background:#F4EEE2;border-radius:20px 20px 0 0}
+.t td:not(.bk){order:4;background:#F4EEE2}
+.t tbody tr:last-child td:not(.bk){border-radius:0 0 20px 20px;padding-bottom:30px !important}
+.t td::before{content:attr(data-l);display:block;margin-bottom:6px;font-family:'Montserrat',sans-serif;font-size:10px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:#7A5C2E}
+.t td.bk::before{color:#C2A06A}
 .pod{border-radius:12px !important;aspect-ratio:4 / 5 !important}
 .pod>img{width:100% !important;height:62% !important;top:0 !important}
 .pod>div[aria-hidden]{background:linear-gradient(180deg,rgba(27,30,69,.1) 20%,rgba(27,30,69,.85) 52%,#1B1E45 64%) !important}
@@ -80,74 +163,94 @@ section{scroll-margin-top:100px}
 .pod>div:last-child>div:last-child svg{width:16px !important}
 }
 </style>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500;1,600&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none !important}</style>
 </head>
 <body>
-<div class="page" style="font-family: Manrope, system-ui, sans-serif; color: #1B1E45; background: #FFFFFF; min-height: 100%">
+<div class="page" style="font-family: Montserrat, system-ui, sans-serif; color: #1B1E45; background: #FFFFFF; min-height: 100%">
 
 
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 64px; text-align: center">
-<nav aria-label="Навигационная цепочка" style="font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #7A5C2E"><a href="index.html" style="color: #7A5C2E; text-decoration: none">Главная</a> <span aria-hidden="true">/</span> О клубе</nav>
-<h1 style="margin: 20px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(48px, 6vw, 84px); font-weight: 500; line-height: 1.02">о клубе</h1>
+<section id="hero" style="position: relative; width: 1440px; box-sizing: border-box; min-height: 960px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 32px 240px; text-align: center; color: #F3EADB; background: radial-gradient(ellipse 42% 38% at 50% 50%, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0) 72%), url(images/club-hero.jpg) center 44% / cover no-repeat; height: 1908px">
+<nav aria-label="Навигационная цепочка" style="font-size: 13px; letter-spacing: 6px; text-transform: uppercase; color: #EFE6D2"><a href="index.html" style="color: #EFE6D2; text-decoration: none">Главная</a> <span aria-hidden="true">/</span> О клубе</nav>
 
+<p style="margin: 30px 0 0; font-size: 40px; letter-spacing: 6px; text-transform: uppercase; color: #EFE6D2">Bookie<br></p>
+<p style="margin: 22px auto 0; max-width: 880px; font-size: 28px; line-height: 1.8; color: rgba(243, 234, 219, 0.88); text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45); height: 386px; width: 851px">Литературный клуб, основанный в 2021 году. <br>Мы читаем 1–2 книги в месяц и обсуждаем их на встречах в Вене и Москве, онлайн и офлайн.&nbsp;<br><br>Bookie – закрытое ядро клуба, Literature Chat – открытая дверь, через которую можно с нами познакомиться.</p>
+<a href="#how" class="scrollcue" aria-label="Листать дальше"><span class="sc-c"><svg viewBox="0 0 32 48" width="32" height="48" aria-hidden="true"><path d="M16 4 V42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path><path d="M5 31 L16 43 L27 31" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
 </section>
 
-<section id="how" style="max-width: 1200px; margin: 0 auto; padding: 88px 32px">
+<section id="how" style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; width: 1251px">
+<h2 style="margin: 0 auto 64px; max-width: 820px; text-align: center; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 4vw, 52px); font-weight: 500; line-height: 1.15">Зачем читать в клубе <span style="font-style: italic; color: #7A5C2E">и почему именно Bookie</span></h2>
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 48px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 56px 96px">
 <div style="text-align: center">
-<div style="font-family: 'Caveat', cursive; font-weight: 400; font-style: normal; font-size: 67px; line-height: 1; color: #7A5C2E">I</div>
-<h3 style="margin: 20px 0 12px; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600">Голосуем за книгу</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #51546E">Книгу выбирают участники голосованием в закрытом чате Bookie. Результат публикуем в Literature Chat.</p>
-</div>
-<div style="text-align: center">
-<div style="font-family: 'Caveat', cursive; font-weight: 400; font-style: normal; font-size: 67px; line-height: 1; color: #7A5C2E">II</div>
+<div role="img" aria-label="Ритм чтения" style="display: flex; justify-content: center; height: 72px; align-items: center"><svg viewBox="0 0 72 72" width="72" height="72" aria-hidden="true"><g stroke="#7A5C2E" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M36 30 C28 24 16 24 8 27 v31 c8 -3 20 -3 28 3 c8 -6 20 -6 28 -3 V27 c-8 -3 -20 -3 -28 3 z"></path><path d="M36 30 v31"></path><path d="M14 35 c6 -1 12 0 16 2 M14 42 c6 -1 12 0 16 2 M42 37 c4 -2 10 -3 16 -2 M42 44 c4 -2 10 -3 16 -2"></path><circle cx="36" cy="13" r="9"></circle><path d="M36 8 v5 l3.5 2.5"></path></g></svg></div>
 <h3 style="margin: 20px 0 12px; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600">Читаем в ритме</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #51546E">Ритм чтения Bookie: 1–2 книги в месяц, в зависимости от объёма и сложности произведения.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #51546E">1–2 книги в месяц в общем ритме. Вместе легче пройти длинную дистанцию: чтение становится привычкой, а обмен впечатлениями делает каждую книгу глубже.</p>
 </div>
 <div style="text-align: center">
-<div style="font-family: 'Caveat', cursive; font-weight: 400; font-style: normal; font-size: 67px; line-height: 1; color: #7A5C2E">III</div>
+<div role="img" aria-label="Встречи онлайн и офлайн" style="display: flex; justify-content: center; height: 72px; align-items: center"><svg viewBox="0 0 72 72" width="72" height="72" aria-hidden="true"><g stroke="#7A5C2E" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="20" width="36" height="24" rx="2"></rect><path d="M4 50 h48 l-4 4 H8 z"></path><path d="M24 28 l9 4 l-9 4 z" fill="#7A5C2E"></path><path d="M50 14 a10 10 0 0 1 0 14 M54 10 a16 16 0 0 1 0 22"></path><path d="M54 42 h12 v8 a6 6 0 0 1 -6 6 h0 a6 6 0 0 1 -6 -6 z"></path><path d="M66 44 a3 3 0 0 1 0 6"></path><path d="M57 37 c-1 -2 1 -3 0 -5 M62 37 c-1 -2 1 -3 0 -5"></path></g></svg></div>
 <h3 style="margin: 20px 0 12px; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600">Встречаемся онлайн и офлайн</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #51546E">Трансляции встреч в Telegram с прямым участием. Если Telegram даёт сбой, эфир переезжает в Clubhouse.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #51546E">Встречи – живые подкасты в Telegram, тёплые и камерные. С камерой или без, собеседником или слушателем. Между нами оживает литература.</p>
+</div>
+<div style="text-align: center">
+<div role="img" aria-label="Голосование" style="display: flex; justify-content: center; height: 72px; align-items: center"><svg viewBox="0 0 72 72" width="72" height="72" aria-hidden="true"><g stroke="#7A5C2E" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 36 h44 l4 26 H10 z"></path><path d="M10 62 h52"></path><path d="M28 36 h16"></path><path d="M24 8 h24 v30 H24 z" fill="#FFFFFF"></path><path d="M30 22 l5 6 l9 -12" stroke="#B3262B" stroke-width="2"></path></g></svg></div>
+<h3 style="margin: 20px 0 12px; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600">Голосуем за книгу</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #51546E">Книги предлагают и выбирают голосованием сами участники. За годы чтения у нас сложился хороший вкус – читаем только то, что стоит прочесть.</p>
 </div>
 </div>
 </section>
 
-<section id="formats" style="background: #FFFFFF; padding: 88px 32px">
+<section id="formats" style="background: #FAF6EE; padding: 88px 32px; position: relative">
+<svg class="torn torn-top" aria-hidden="true" viewBox="0 0 1440 30" preserveAspectRatio="none" style="position: absolute; left: 0; top: -27px; width: 100%; height: 30px; z-index: 1; filter: drop-shadow(0 -2px 2px rgba(122, 92, 46, 0.14)); pointer-events: none"><path d="M0 30 L0 12.7 L4.7 14.6 L9.2 13.5 L13.8 7.5 L25.2 9.3 L37.8 15.2 L50.6 6.7 L57.2 6.4 L68.5 8.9 L78.3 12.0 L82.8 8.8 L90.7 11.0 L98.8 10.8 L109.0 9.9 L117.8 20.0 L124.4 20.9 L135.2 8.4 L139.5 16.7 L148.7 20.0 L158.9 15.5 L167.1 19.4 L175.3 18.6 L185.1 21.9 L191.7 12.2 L195.9 9.6 L200.4 15.8 L208.0 19.4 L216.9 20.1 L228.7 10.5 L235.9 20.1 L241.3 6.2 L249.6 10.5 L257.4 11.9 L270.0 17.0 L279.5 20.8 L290.6 20.0 L298.1 13.7 L302.6 3.7 L309.7 3.4 L314.6 15.6 L324.1 6.9 L331.4 8.0 L344.4 13.5 L349.1 7.6 L355.5 14.5 L368.1 14.9 L372.3 14.4 L384.1 15.8 L389.6 18.4 L400.6 14.4 L413.5 19.6 L424.8 18.0 L432.0 4.3 L438.4 17.1 L446.4 21.0 L459.0 9.1 L464.8 9.3 L476.9 19.4 L486.7 20.4 L498.9 18.5 L507.2 8.9 L514.2 18.8 L521.8 12.4 L532.3 5.2 L544.4 22.2 L557.3 16.5 L566.2 12.8 L576.1 14.4 L584.0 19.9 L589.9 7.4 L599.1 10.1 L604.3 20.6 L612.4 15.3 L620.2 20.7 L629.0 13.8 L634.7 6.1 L640.2 13.6 L649.2 11.2 L658.2 19.2 L664.5 10.4 L673.0 15.0 L685.2 13.1 L693.8 14.2 L701.9 14.5 L714.3 17.2 L726.8 10.2 L739.3 15.7 L747.3 2.9 L757.3 18.5 L762.7 17.5 L768.0 20.1 L774.0 21.2 L782.3 21.8 L787.8 12.9 L794.8 9.1 L805.3 6.3 L813.3 6.3 L822.9 19.0 L834.0 19.2 L838.4 14.8 L846.2 20.6 L852.5 8.4 L861.6 12.8 L871.8 17.2 L881.5 22.4 L886.1 19.8 L893.2 14.8 L899.6 8.1 L905.8 3.3 L911.6 11.0 L922.4 10.6 L928.0 9.1 L932.1 17.7 L937.9 13.6 L942.8 19.1 L951.3 19.4 L959.8 17.0 L966.9 19.3 L976.6 12.5 L981.1 10.5 L987.4 12.0 L999.3 14.2 L1005.9 12.8 L1012.3 21.4 L1021.2 9.9 L1028.0 10.5 L1036.2 14.1 L1040.3 9.2 L1044.7 6.4 L1050.8 15.4 L1061.5 16.5 L1073.4 12.2 L1086.3 8.4 L1096.1 6.7 L1108.1 16.0 L1119.4 8.2 L1128.0 19.4 L1139.4 15.3 L1149.5 12.4 L1154.7 15.1 L1163.8 16.0 L1173.9 16.8 L1184.6 14.0 L1194.6 7.1 L1200.8 9.5 L1206.7 17.8 L1215.1 12.1 L1225.3 18.3 L1235.1 4.8 L1245.7 10.9 L1249.9 8.7 L1260.1 17.0 L1268.3 17.4 L1274.1 21.7 L1278.2 13.3 L1290.9 10.3 L1303.4 9.4 L1308.7 14.4 L1313.9 19.1 L1325.9 21.2 L1334.3 6.3 L1342.3 9.3 L1349.2 22.0 L1360.7 7.9 L1371.1 19.1 L1378.7 22.0 L1385.9 8.3 L1390.8 23.7 L1397.1 10.3 L1402.8 12.0 L1414.7 19.0 L1427.0 21.1 L1437.4 6.8 L1440 17.0 L1440 30 Z" fill="#FAF6EE"></path></svg>
 <div style="max-width: 1200px; margin: 0 auto">
 <div style="display: flex; align-items: center; justify-content: center; gap: clamp(32px, 8vw, 120px)">
 <img src="images/logo-B.png" alt="Bookie" style="height: 170px; width: auto">
 <span aria-hidden="true" style="font-family: 'Cormorant Garamond', serif; font-size: 72px; line-height: 1">&amp;</span>
 <img src="images/logo-L.png" alt="Literature Chat" style="height: 170px; width: auto">
 </div>
-<h2 style="margin: 88px 0 0; text-align: center; font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 4vw, 52px); font-weight: 500">Два формата</h2>
-<p style="margin: 16px auto 48px; text-align: center; font-size: 17px; line-height: 1.7; max-width: 640px; color: #51546E">Bookie — закрытое ядро клуба. Literature Chat — открытая витрина, через которую можно познакомиться с миром Bookie.<br><br></p>
+<h2 style="margin: 88px 0 0; text-align: center; font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 4vw, 52px); font-weight: 500">Два формата. Один клуб</h2>
+<p style="margin: 16px auto 48px; text-align: center; font-size: 17px; line-height: 1.7; max-width: 640px; color: #51546E; width: 647px; height: 91px">Bookie – закрытое ядро клуба. Literature Chat – открытая витрина, через которую можно познакомиться с миром Bookie.<br><br></p>
+<div class="eco" style="display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 56px; align-items: center; max-width: 1200px; margin: 8px auto 80px">
+<div id="lc-card" class="eco-card eco-lc" style="align-self: stretch; box-sizing: border-box; background: linear-gradient(180deg, rgba(74, 98, 66, 0.26) 0%, rgba(74, 98, 66, 0.10) 45%, rgba(74, 98, 66, 0) 100%); border: none; box-shadow: 0 -6px 40px 10px rgba(74, 98, 66, 0.14); color: #1F2A1C; border-radius: 32px; padding: 32px; display: flex; flex-direction: column">
+<p style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500; line-height: 1.1; color: #1F2A1C">Literature Chat</p>
+<div style="height: 10px"></div>
+<ul style="margin: 0; padding: 0; list-style: none"><li style="padding: 10px 0; border-bottom: 1px solid rgba(74, 98, 66, 0.2); font-size: 15px; line-height: 1.5; color: #4A5546">Бесплатно, без депозита</li><li style="padding: 10px 0; border-bottom: 1px solid rgba(74, 98, 66, 0.2); font-size: 15px; line-height: 1.5; color: #4A5546">Новости, анонсы и интересные цитаты</li><li style="padding: 10px 0; border-bottom: 1px solid rgba(74, 98, 66, 0.2); font-size: 15px; line-height: 1.5; color: #4A5546">Короткие видео о книгах</li></ul>
+<div class="shot shot-lc" style="align-self: center; width: 100%; max-width: 280px; box-sizing: border-box; margin-top: 28px; padding: 10px; border-radius: 40px; background: #0E0E10; box-shadow: 0 30px 60px -24px rgba(27, 30, 69, 0.55), inset 0 0 0 1.5px #3A3A40">
+<img src="images/chat-example.jpg" alt="Скриншот Literature Chat в Telegram: темы «Сейчас читаем», «Фотогалерея „Человек и книга“», «Новости», «Общение &amp; Рецензии»" style="display: block; width: 100%; aspect-ratio: 720 / 900; object-fit: cover; object-position: center top; border-radius: 30px">
+</div>
+</div>
+<div class="eco-dia" role="img" aria-label="Круговая диаграмма: большой внешний круг – Literature Chat; маленький круг в центре – Bookie, вход в него через депозит" style="position: relative; width: 380px; height: 380px; border-radius: 50%; background: radial-gradient(circle at 50% 50%, rgba(74, 98, 66, 0.30) 0%, rgba(74, 98, 66, 0.14) 50%, rgba(74, 98, 66, 0.03) 100%); box-shadow: inset 0 0 0 1px rgba(74, 98, 66, 0.22)">
+<a href="#lc-card" class="dia-go" aria-label="Перейти к Literature Chat" style="position: absolute; inset: 0; border-radius: 50%; z-index: 1"></a>
+<p aria-hidden="true" style="position: absolute; top: 50px; left: 0; right: 0; margin: 0; text-align: center; font-family: 'Cormorant Garamond', serif; font-size: 22px; font-style: italic; color: #3E5039">Literature Chat</p>
+
+<div class="core" style="z-index: 2; position: absolute; left: 50%; top: 50%; width: 135px; height: 135px; overflow: hidden; margin: -67.5px 0 0 -67.5px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #2E3370 0%, #1B1E45 70%); box-shadow: 0 12px 30px rgba(27, 30, 69, 0.4), inset 0 0 0 1.5px #6E7BD8; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #EFE7D6">
+<span class="core-t" style="font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 500; line-height: 1">Bookie</span>
+<a href="#bk-card" class="dia-go" aria-label="Перейти к Bookie" style="position: absolute; inset: 0; border-radius: 50%; z-index: 3"></a>
+</div>
+</div>
+<div id="bk-card" class="eco-card eco-bk" style="align-self: stretch; box-sizing: border-box; background: radial-gradient(130% 90% at 50% 0%, #262B5E 0%, #1B1E45 65%); border: none; box-shadow: 0 0 44px 14px rgba(27, 30, 69, 0.42); border-radius: 32px; padding: 32px; display: flex; flex-direction: column; color: #EFE7D6">
+<p style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500; line-height: 1.1; color: #EFE7D6">Bookie</p>
+<div style="height: 10px"></div>
+<ul style="margin: 0; padding: 0; list-style: none"><li style="padding: 10px 0; border-bottom: 1px solid rgba(194, 160, 106, 0.35); font-size: 15px; line-height: 1.5; color: #D9D1C0">Вход через депозит</li><li style="padding: 10px 0; border-bottom: 1px solid rgba(194, 160, 106, 0.35); font-size: 15px; line-height: 1.5; color: #D9D1C0">Голосование за книгу месяца</li><li style="padding: 10px 0; border-bottom: 1px solid rgba(194, 160, 106, 0.35); font-size: 15px; line-height: 1.5; color: #D9D1C0">Трансляции встреч и прямое участие</li></ul>
+<div class="shot shot-bk" style="align-self: center; width: 100%; max-width: 280px; box-sizing: border-box; margin-top: 28px; padding: 10px; border-radius: 40px; background: #0E0E10; box-shadow: 0 30px 60px -24px rgba(27, 30, 69, 0.55), inset 0 0 0 1.5px #3A3A40">
+<img src="images/bookie-example.jpg" alt="Скриншот закрытого чата Bookie: голосование за книгу месяца «Степной волк» или «Баудолино»" style="display: block; width: 100%; aspect-ratio: 720 / 900; object-fit: cover; object-position: center top; border-radius: 30px">
+</div>
+</div>
+</div>
 <div style="overflow-x: auto">
-<table class="t" style="width: 100%; min-width: 760px; text-align: left">
-<thead>
-<tr>
-<th scope="col" style="width: 22%; padding: 0"><br></th>
-<th scope="col" class="bk" style="width: 39%; padding: 40px 36px 14px; vertical-align: bottom; background: #1B1E45; color: #EFE7D6"><div style="font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #C2A06A">Luxury Maximum</div><div style="margin-top: 8px; font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 500; line-height: 1">Bookie</div><div style="width: 40px; height: 1px; background: #C2A06A; margin-top: 18px"></div></th>
-<th scope="col" style="width: 39%; padding: 40px 36px 14px; vertical-align: bottom; color: #1B1E45"><div style="font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #7A5C2E">Base Minimum</div><div style="margin-top: 8px; font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 500; line-height: 1">Literature Chat</div><div style="width: 40px; height: 1px; background: #A88752; margin-top: 18px"></div></th>
-</tr>
-</thead>
-<tbody>
-<tr><th scope="row" style="padding: 30px 28px 30px 0; vertical-align: top; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: #7A5C2E">Позиционирование</th><td class="bk" style="padding: 26px 36px; vertical-align: top; background: #1B1E45; color: #EFE7D6; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35">Закрытое ядро клуба. <span style="font-family: 'Caveat', cursive; font-weight: 400; font-style: normal; font-size: 1.2em">Best friends only</span></td><td style="padding: 26px 36px; vertical-align: top; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35; color: #1B1E45">Открытое внешнее поле бренда</td></tr>
-<tr><th scope="row" style="padding: 30px 28px 30px 0; vertical-align: top; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: #7A5C2E">Доступ</th><td class="bk" style="padding: 26px 36px; vertical-align: top; background: #1B1E45; color: #EFE7D6; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35">Только участники, внёсшие депозит — высокий уровень ценности</td><td style="padding: 26px 36px; vertical-align: top; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35; color: #1B1E45">Открытая среда, аудитория сохраняется полностью</td></tr>
-<tr><th scope="row" style="padding: 30px 28px 30px 0; vertical-align: top; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: #7A5C2E">Эксклюзив</th><td class="bk" style="padding: 26px 36px; vertical-align: top; background: #1B1E45; color: #EFE7D6; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35">Трансляции встреч клуба, прямое участие</td><td style="padding: 26px 36px; vertical-align: top; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.35; color: #1B1E45">Короткие видеоматериалы, интересные цитаты</td></tr>
-</tbody>
-</table>
+
 </div>
 </div>
+<svg class="torn torn-bot" aria-hidden="true" viewBox="0 0 1440 30" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -27px; width: 100%; height: 30px; z-index: 1; filter: drop-shadow(0 2px 2px rgba(122, 92, 46, 0.14)); pointer-events: none"><path d="M0 0 L0 18.2 L12.3 22.0 L19.4 19.2 L32.2 19.8 L38.9 15.1 L44.4 17.4 L52.9 20.5 L65.9 19.9 L70.7 21.1 L77.0 14.9 L87.8 17.4 L96.5 18.0 L101.0 19.6 L106.2 15.9 L117.9 23.1 L125.5 16.9 L137.2 14.7 L147.6 9.7 L156.8 24.0 L169.2 10.8 L181.9 23.5 L190.6 13.100000000000001 L201.1 13.600000000000001 L209.2 12.399999999999999 L215.3 9.3 L222.1 20.6 L232.4 22.0 L241.6 16.8 L245.7 19.2 L258.3 13.7 L266.6 15.6 L277.0 19.1 L287.0 15.6 L299.4 22.0 L307.1 10.100000000000001 L317.8 11.2 L324.6 13.7 L335.4 19.3 L343.9 21.8 L353.9 9.899999999999999 L359.8 12.899999999999999 L364.3 17.7 L376.3 12.3 L388.7 14.4 L399.4 23.5 L406.8 18.0 L412.3 25.4 L424.9 22.0 L430.8 18.3 L442.2 17.3 L449.5 10.600000000000001 L461.6 23.5 L472.9 16.4 L477.5 6.800000000000001 L489.6 14.0 L499.1 19.8 L506.0 17.0 L518.2 13.899999999999999 L522.4 20.3 L535.1 8.7 L541.3 17.1 L553.7 21.1 L564.3 10.8 L573.8 18.8 L581.0 14.5 L591.8 24.7 L600.8 18.8 L612.7 12.399999999999999 L617.6 16.0 L625.6 20.3 L635.2 13.2 L646.8 10.0 L653.5 14.9 L664.1 23.4 L669.5 9.899999999999999 L676.4 17.7 L685.0 20.3 L694.9 8.399999999999999 L706.3 10.600000000000001 L710.6 22.4 L723.4 14.7 L730.7 10.100000000000001 L737.1 11.600000000000001 L742.0 14.5 L748.0 21.1 L754.3 14.4 L760.1 23.8 L770.2 21.0 L776.0 11.3 L780.6 22.4 L789.6 17.1 L799.8 19.4 L812.4 19.0 L819.6 17.3 L832.6 15.9 L838.4 23.9 L846.2 10.899999999999999 L858.2 21.5 L867.1 13.7 L871.9 14.0 L880.5 21.5 L892.8 22.3 L904.0 12.3 L916.5 8.399999999999999 L921.0 9.2 L933.2 14.1 L938.6 12.399999999999999 L950.2 13.600000000000001 L957.8 15.7 L962.9 20.0 L975.0 23.3 L985.8 23.4 L990.9 14.4 L1000.5 19.1 L1009.8 17.2 L1017.8 15.8 L1026.2 20.2 L1037.2 16.9 L1042.2 21.9 L1047.0 16.9 L1051.4 11.5 L1062.4 15.8 L1069.8 5.199999999999999 L1082.7 12.3 L1088.5 8.3 L1101.1 6.5 L1113.5 23.0 L1124.3 21.5 L1130.7 10.899999999999999 L1143.0 20.6 L1149.9 26.8 L1162.3 13.100000000000001 L1167.8 11.100000000000001 L1177.6 18.2 L1186.6 14.7 L1191.5 8.100000000000001 L1199.0 6.300000000000001 L1208.2 18.2 L1216.2 21.2 L1220.7 9.5 L1233.5 14.6 L1240.3 27.5 L1249.9 17.1 L1261.9 20.4 L1266.1 24.0 L1271.1 17.4 L1280.4 20.7 L1288.7 21.8 L1294.9 20.2 L1306.7 11.5 L1313.1 23.8 L1322.1 18.4 L1330.1 9.0 L1336.4 9.2 L1344.0 17.4 L1348.1 15.2 L1353.4 20.8 L1362.0 13.7 L1367.5 19.0 L1372.0 9.8 L1382.4 23.9 L1393.1 16.6 L1401.2 23.1 L1405.6 18.6 L1415.8 10.5 L1422.2 15.1 L1433.3 14.2 L1440 19.4 L1440 0 Z" fill="#FAF6EE"></path></svg>
 </section>
+
 
 <section id="projects" style="background: #FFFFFF; color: #1B1E45; padding: 88px 32px">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 100%">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 4vw, 52px); font-weight: 500">Проекты клуба</h2>
-<p style="margin: 20px 0 0; font-size: 17px; line-height: 1.7; max-width: 640px; color: #51546E; width: 761px">Bookie — творческий центр, где рождаются совместные проекты: тематические подкасты, образовательные курсы, издание книг. Уже работают:</p>
+<p style="margin: 20px 0 0; font-size: 17px; line-height: 1.7; max-width: 640px; color: #51546E; width: 761px">Bookie – творческий центр, где рождаются совместные проекты: тематические подкасты, образовательные курсы, издание книг. Уже работают:</p>
 </div>
 <div style="flex: 1 1 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
 <div style="border: 1px solid #A88752; padding: 32px">
@@ -168,15 +271,16 @@ section{scroll-margin-top:100px}
 </div>
 </section>
 
-<footer style="background: #1B1E45; color: #EFE7D6; padding: 72px 32px 32px; width: 1376px; height: 407px">
+<footer style="background: #1B1E45; color: #EFE7D6; padding: 72px 32px 32px">
 <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 48px">
-<div><img src="images/logo-B-cream.png" alt="Bookie" style="height: 96px; width: auto"><p style="font-family: 'Caveat', cursive; font-weight: 400; margin: 20px 0 0; font-size: 31px; font-style: normal">Tell only your best friends</p><p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #B9B09C">Литературный клуб с 2021 года. Встречи онлайн и офлайн.</p></div>
+<div><img src="images/logo-B-cream.png" alt="Bookie" style="height: 96px; width: auto"><p style="font-family: 'Cormorant Garamond', serif; font-weight: 500; margin: 20px 0 0; font-size: 31px; font-style: italic">Tell only your best friends</p><p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #B9B09C">Литературный клуб с 2021 года. Встречи онлайн и офлайн.</p></div>
 <div><p style="margin: 0 0 18px; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: #C2A06A">Сайт</p><ul style="margin: 0; padding: 0; list-style: none; font-size: 15px"><li style="margin: 0 0 10px"><a href="index.html" style="color: #EFE7D6; text-decoration: none">Главная</a></li><li style="margin: 0 0 10px"><a href="club.html" style="color: #EFE7D6; text-decoration: none">О клубе</a></li><li style="margin: 0 0 10px"><a href="book.html" style="color: #EFE7D6; text-decoration: none">Книга месяца</a></li><li style="margin: 0 0 10px"><a href="join.html" style="color: #EFE7D6; text-decoration: none">Участие</a></li><li style="margin: 0 0 10px"><a href="meetings.html" style="color: #EFE7D6; text-decoration: none">Встречи</a></li></ul></div>
 <div><p style="margin: 0 0 18px; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: #C2A06A">Мы в сети</p><ul style="margin: 0; padding: 0; list-style: none; font-size: 15px"><li style="margin: 0 0 10px"><a href="https://t.me/+7Q3R8TOMorgxZjZi" target="_blank" rel="noopener" style="color: #EFE7D6; text-decoration: none">Telegram · Literature Chat</a></li><li style="margin: 0 0 10px"><a href="https://web.tribute.tg/d/FzC" target="_blank" rel="noopener" style="color: #EFE7D6; text-decoration: none">Вступить в Bookie (Tribute)</a></li><li style="margin: 0 0 10px"><a href="https://youtube.com/@bookie.podcast" target="_blank" rel="noopener" style="color: #EFE7D6; text-decoration: none">YouTube · подкаст</a></li><li style="margin: 0 0 10px"><a href="https://www.instagram.com/literature.chat/" target="_blank" rel="noopener" style="color: #EFE7D6; text-decoration: none">Instagram · рилсы</a></li></ul></div>
 </div>
 <div style="max-width: 1200px; margin: 56px auto 0; padding-top: 24px; border-top: 1px solid #34386A; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 13px; color: #9497B5"><span>© 2021–2026 Bookie</span><span>Литературный клуб · встречи онлайн и офлайн</span></div>
 </footer>
 </div>
+
 
 
 
